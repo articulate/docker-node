@@ -20,11 +20,12 @@ Base Node.js Docker images.
 > 🌟 recommended image
 
 Use `articulate/node:26` for new and upgraded services. For AWS Lambda, use
-`articulate/node:24-lambda`. There is no Node 26 Lambda image yet.
+`articulate/node:26-lambda`.
 
 * __articulate/node:26__ 🌟
+* articulate/node:26-lambda 🌟
 * __articulate/node:24__
-* articulate/node:24-lambda 🌟
+* articulate/node:24-lambda
 * __articulate/node:22__
 * articulate/node:22-lambda
 * __articulate/node:20__
